@@ -114,5 +114,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Publicar um rascunho cria a tag e dispara este job com a versão já no ar.
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "A versão $GITHUB_REF_NAME já existe; nada a criar."
+            exit 0
+          fi
           gh release create "$GITHUB_REF_NAME" arquivos/*/dist/* --repo "$GITHUB_REPOSITORY" \
             --draft --title "Git Larp ${GITHUB_REF_NAME#v}" --generate-notes
