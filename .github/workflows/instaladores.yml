@@ -1,0 +1,118 @@
+name: Instaladores
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+    paths-ignore: ["**.md", "imagens/**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  linux:
+    # O mais antigo disponível: o executável funciona dele para a frente.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable --no-self-update && rustup default stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - run: cargo build --release
+      - name: Montar .deb e .AppImage
+        run: |
+          curl -fsSLo /tmp/appimagetool https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x /tmp/appimagetool
+          APPIMAGE_EXTRACT_AND_RUN=1 APPIMAGETOOL=/tmp/appimagetool instaladores/linux.sh target/release/git-larp dist
+      - name: Instalar o .deb e abrir a janela
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy ./dist/*.deb xvfb libgl1-mesa-dri
+          cargo build --example print
+          xvfb-run -a target/debug/examples/print janela-linux.png
+          git-larp --ajuda || test $? -eq 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: |
+            dist/*
+            janela-linux.png
+
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable --no-self-update; rustup default stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - run: cargo build --release
+      - name: Montar o instalador
+        run: |
+          $versao = (Select-String -Path Cargo.toml -Pattern '^version = "(.*)"').Matches[0].Groups[1].Value
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q "/DVersao=$versao" "/DPrograma=$PWD\target\release\git-larp.exe" instaladores\windows.iss
+      - name: Instalar, usar e desinstalar
+        run: instaladores\testar-windows.ps1
+      - name: Fotografar a janela
+        run: cargo run --example print janela-windows.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows
+          path: |
+            dist/*
+            *.png
+
+  mac:
+    runs-on: macos-15
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable --no-self-update && rustup default stable && rustup target add x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - run: cargo build --release --target aarch64-apple-darwin --target x86_64-apple-darwin
+      - name: Montar o .dmg
+        run: |
+          lipo -create -output git-larp target/{aarch64,x86_64}-apple-darwin/release/git-larp
+          instaladores/mac.sh git-larp dist
+      - name: Instalar e usar
+        run: instaladores/testar-mac.sh
+      - name: Fotografar a janela
+        run: cargo run --example print janela-mac.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mac
+          path: |
+            dist/*
+            *.png
+
+  publicar:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [linux, windows, mac]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: arquivos
+      - name: Criar o rascunho da versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" arquivos/*/dist/* --repo "$GITHUB_REPOSITORY" \
+            --draft --title "Git Larp ${GITHUB_REF_NAME#v}" --generate-notes

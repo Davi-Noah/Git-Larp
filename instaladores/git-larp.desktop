@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Git Larp
+Comment=Pareça um dev assíduo
+Exec=git-larp
+Icon=git-larp
+Terminal=false
+Categories=Development;
+Keywords=git;commit;larp;
+StartupWMClass=git-larp

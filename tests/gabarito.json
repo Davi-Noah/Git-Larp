@@ -1,0 +1,3098 @@
+[
+ {
+  "config": {
+   "repo": "/x",
+   "email": "a@b",
+   "min": 1,
+   "max": 8,
+   "inicio": "09:00",
+   "fim": "23:00",
+   "folga": 15,
+   "fuso": "America/Fortaleza",
+   "persona": "estagiario",
+   "seed": "seed-de-teste",
+   "criadoEm": "2027-01-01T10:00:00-03:00"
+  },
+  "dias": [
+   {
+    "data": "2027-01-01",
+    "plano": [
+     [
+      "2027-01-01#1",
+      1798809766,
+      "console.log(\"chegou aqui\")"
+     ],
+     [
+      "2027-01-01#2",
+      1798847310,
+      "fix"
+     ]
+    ]
+   },
+   {
+    "data": "2027-02-28",
+    "plano": [
+     [
+      "2027-02-28#1",
+      1803834963,
+      "teste"
+     ],
+     [
+      "2027-02-28#2",
+      1803852696,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2027-02-28#3",
+      1803858551,
+      "reinicia e vê se volta"
+     ],
+     [
+      "2027-02-28#4",
+      1803865340,
+      "não sei por que parou de funcionar"
+     ]
+    ]
+   },
+   {
+    "data": "2027-03-14",
+    "plano": [
+     [
+      "2027-03-14#1",
+      1805027407,
+      "fix final v2 (usar esse)"
+     ],
+     [
+      "2027-03-14#2",
+      1805069876,
+      "o sênior pediu para mudar"
+     ],
+     [
+      "2027-03-14#3",
+      1805070697,
+      "fix final"
+     ]
+    ]
+   },
+   {
+    "data": "2027-04-04",
+    "plano": [
+     [
+      "2027-04-04#1",
+      1806843213,
+      "esqueci um ponto e vírgula"
+     ],
+     [
+      "2027-04-04#2",
+      1806848502,
+      "agora vai"
+     ],
+     [
+      "2027-04-04#3",
+      1806861344,
+      "fix 2: agora vai"
+     ],
+     [
+      "2027-04-04#4",
+      1806862473,
+      "desaprendi git hoje"
+     ],
+     [
+      "2027-04-04#5",
+      1806874755,
+      "copiei do Stack Overflow"
+     ],
+     [
+      "2027-04-04#6",
+      1806875970,
+      "ajustes dos ajustes"
+     ],
+     [
+      "2027-04-04#7",
+      1806883255,
+      "volta a cor do botão"
+     ]
+    ]
+   },
+   {
+    "data": "2027-07-19",
+    "plano": [
+     [
+      "2027-07-19#1",
+      1816000705,
+      "copiei a pergunta, não a resposta"
+     ],
+     [
+      "2027-07-19#2",
+      1816001501,
+      "agora vai"
+     ],
+     [
+      "2027-07-19#3",
+      1816003254,
+      "fix final v2 (usar esse)"
+     ],
+     [
+      "2027-07-19#4",
+      1816009965,
+      "finge que esse commit não existe"
+     ],
+     [
+      "2027-07-19#5",
+      1816017488,
+      "agora copiei a resposta"
+     ],
+     [
+      "2027-07-19#6",
+      1816025265,
+      "esqueci de salvar o arquivo"
+     ],
+     [
+      "2027-07-19#7",
+      1816038535,
+      "aumenta o timeout até passar"
+     ],
+     [
+      "2027-07-19#8",
+      1816040506,
+      "desfaz o agora vai"
+     ]
+    ]
+   },
+   {
+    "data": "2027-09-05",
+    "plano": []
+   },
+   {
+    "data": "2027-11-07",
+    "plano": [
+     [
+      "2027-11-07#1",
+      1825604239,
+      "muda a cor do botão"
+     ]
+    ]
+   },
+   {
+    "data": "2028-02-29",
+    "plano": [
+     [
+      "2028-02-29#1",
+      1835444775,
+      "ajustes"
+     ],
+     [
+      "2028-02-29#2",
+      1835452088,
+      "copiei a pergunta, não a resposta"
+     ],
+     [
+      "2028-02-29#3",
+      1835462096,
+      "fix"
+     ],
+     [
+      "2028-02-29#4",
+      1835468244,
+      "o sênior pediu para mudar"
+     ],
+     [
+      "2028-02-29#5",
+      1835472015,
+      "aprendi git hoje"
+     ]
+    ]
+   },
+   {
+    "data": "2028-12-31",
+    "plano": []
+   }
+  ]
+ },
+ {
+  "config": {
+   "repo": "/x",
+   "email": "a@b",
+   "min": 30,
+   "max": 30,
+   "inicio": "09:15",
+   "fim": "09:16",
+   "folga": 0,
+   "fuso": "America/Fortaleza",
+   "persona": "senior",
+   "seed": "outra ção",
+   "criadoEm": "2027-01-01T10:00:00-03:00"
+  },
+  "dias": [
+   {
+    "data": "2027-01-01",
+    "plano": [
+     [
+      "2027-01-01#1",
+      1798805700,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2027-01-01#2",
+      1798805705,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-01-01#3",
+      1798805706,
+      "troca herança por composição e arrependimento"
+     ],
+     [
+      "2027-01-01#4",
+      1798805711,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2027-01-01#5",
+      1798805712,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2027-01-01#6",
+      1798805713,
+      "aceita o code review sem discutir (mentira)"
+     ],
+     [
+      "2027-01-01#7",
+      1798805715,
+      "documenta a gambiarra como padrão de projeto"
+     ],
+     [
+      "2027-01-01#8",
+      1798805716,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2027-01-01#9",
+      1798805717,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-01-01#10",
+      1798805719,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2027-01-01#11",
+      1798805720,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-01-01#12",
+      1798805722,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-01-01#13",
+      1798805724,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-01-01#14",
+      1798805726,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2027-01-01#15",
+      1798805727,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2027-01-01#16",
+      1798805728,
+      "invalida o cache, reza e segue"
+     ],
+     [
+      "2027-01-01#17",
+      1798805729,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2027-01-01#18",
+      1798805731,
+      "a dívida técnica venceu, renegociando"
+     ],
+     [
+      "2027-01-01#19",
+      1798805732,
+      "git blame apontou para mim"
+     ],
+     [
+      "2027-01-01#20",
+      1798805735,
+      "era DNS"
+     ],
+     [
+      "2027-01-01#21",
+      1798805739,
+      "remove dependência que fazia uma soma"
+     ],
+     [
+      "2027-01-01#22",
+      1798805742,
+      "nomeia a gambiarra em inglês"
+     ],
+     [
+      "2027-01-01#23",
+      1798805745,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-01-01#24",
+      1798805746,
+      "fecha issue como comportamento esperado"
+     ],
+     [
+      "2027-01-01#25",
+      1798805747,
+      "volta para tabs"
+     ],
+     [
+      "2027-01-01#26",
+      1798805749,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2027-01-01#27",
+      1798805751,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-01-01#28",
+      1798805757,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2027-01-01#29",
+      1798805758,
+      "corrige fuso horário pela última vez"
+     ],
+     [
+      "2027-01-01#30",
+      1798805759,
+      "apaga 300 linhas, melhor commit do ano"
+     ]
+    ]
+   },
+   {
+    "data": "2027-02-28",
+    "plano": [
+     [
+      "2027-02-28#1",
+      1803816900,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2027-02-28#2",
+      1803816901,
+      "a dívida técnica venceu, renegociando"
+     ],
+     [
+      "2027-02-28#3",
+      1803816903,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2027-02-28#4",
+      1803816904,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2027-02-28#5",
+      1803816905,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2027-02-28#6",
+      1803816907,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-02-28#7",
+      1803816911,
+      "renomeia Manager para Service"
+     ],
+     [
+      "2027-02-28#8",
+      1803816912,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2027-02-28#9",
+      1803816914,
+      "fecha issue como comportamento esperado"
+     ],
+     [
+      "2027-02-28#10",
+      1803816916,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-02-28#11",
+      1803816917,
+      "remove código que eu mesmo escrevi"
+     ],
+     [
+      "2027-02-28#12",
+      1803816918,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2027-02-28#13",
+      1803816919,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2027-02-28#14",
+      1803816920,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-02-28#15",
+      1803816924,
+      "invalida o cache, reza e segue"
+     ],
+     [
+      "2027-02-28#16",
+      1803816925,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2027-02-28#17",
+      1803816929,
+      "extrai interface com uma única implementação"
+     ],
+     [
+      "2027-02-28#18",
+      1803816930,
+      "corrige fuso horário pela última vez"
+     ],
+     [
+      "2027-02-28#19",
+      1803816933,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2027-02-28#20",
+      1803816936,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2027-02-28#21",
+      1803816937,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-02-28#22",
+      1803816938,
+      "depende"
+     ],
+     [
+      "2027-02-28#23",
+      1803816948,
+      "remove dependência que fazia uma soma"
+     ],
+     [
+      "2027-02-28#24",
+      1803816949,
+      "move a complexidade para outro lugar"
+     ],
+     [
+      "2027-02-28#25",
+      1803816950,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-02-28#26",
+      1803816954,
+      "simplifica a abstração que eu defendi em reunião"
+     ],
+     [
+      "2027-02-28#27",
+      1803816955,
+      "corrige fuso horário"
+     ],
+     [
+      "2027-02-28#28",
+      1803816956,
+      "remove TODO de 2019 sem fazer"
+     ],
+     [
+      "2027-02-28#29",
+      1803816958,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-02-28#30",
+      1803816959,
+      "aceita o code review sem discutir (mentira)"
+     ]
+    ]
+   },
+   {
+    "data": "2027-03-14",
+    "plano": [
+     [
+      "2027-03-14#1",
+      1805026504,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2027-03-14#2",
+      1805026506,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-03-14#3",
+      1805026509,
+      "depende"
+     ],
+     [
+      "2027-03-14#4",
+      1805026510,
+      "invalida o cache, reza e segue"
+     ],
+     [
+      "2027-03-14#5",
+      1805026511,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-03-14#6",
+      1805026512,
+      "extrai interface com uma única implementação"
+     ],
+     [
+      "2027-03-14#7",
+      1805026513,
+      "volta para tabs"
+     ],
+     [
+      "2027-03-14#8",
+      1805026515,
+      "nomeia a gambiarra em inglês"
+     ],
+     [
+      "2027-03-14#9",
+      1805026516,
+      "corrige fuso horário"
+     ],
+     [
+      "2027-03-14#10",
+      1805026521,
+      "documenta a gambiarra como padrão de projeto"
+     ],
+     [
+      "2027-03-14#11",
+      1805026522,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2027-03-14#12",
+      1805026524,
+      "volta para o monolito"
+     ],
+     [
+      "2027-03-14#13",
+      1805026525,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2027-03-14#14",
+      1805026526,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-03-14#15",
+      1805026527,
+      "renomeia Manager para Service"
+     ],
+     [
+      "2027-03-14#16",
+      1805026531,
+      "não era DNS (era DNS)"
+     ],
+     [
+      "2027-03-14#17",
+      1805026533,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2027-03-14#18",
+      1805026535,
+      "troca herança por composição e arrependimento"
+     ],
+     [
+      "2027-03-14#19",
+      1805026541,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-03-14#20",
+      1805026542,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2027-03-14#21",
+      1805026543,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2027-03-14#22",
+      1805026545,
+      "simplifica a abstração que eu defendi em reunião"
+     ],
+     [
+      "2027-03-14#23",
+      1805026546,
+      "git blame apontou para mim"
+     ],
+     [
+      "2027-03-14#24",
+      1805026547,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-03-14#25",
+      1805026548,
+      "remove dependência que fazia uma soma"
+     ],
+     [
+      "2027-03-14#26",
+      1805026551,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-03-14#27",
+      1805026553,
+      "remove código que eu mesmo escrevi"
+     ],
+     [
+      "2027-03-14#28",
+      1805026554,
+      "otimização prematura, porém minha"
+     ],
+     [
+      "2027-03-14#29",
+      1805026558,
+      "adiciona TODO para o próximo sênior"
+     ],
+     [
+      "2027-03-14#30",
+      1805026559,
+      "renomeia Service para Handler"
+     ]
+    ]
+   },
+   {
+    "data": "2027-04-04",
+    "plano": [
+     [
+      "2027-04-04#1",
+      1806840900,
+      "remove TODO de 2019 sem fazer"
+     ],
+     [
+      "2027-04-04#2",
+      1806840901,
+      "corrige fuso horário"
+     ],
+     [
+      "2027-04-04#3",
+      1806840902,
+      "a dívida técnica venceu, renegociando"
+     ],
+     [
+      "2027-04-04#4",
+      1806840903,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2027-04-04#5",
+      1806840906,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-04-04#6",
+      1806840907,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2027-04-04#7",
+      1806840909,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2027-04-04#8",
+      1806840910,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-04-04#9",
+      1806840911,
+      "otimização prematura, porém minha"
+     ],
+     [
+      "2027-04-04#10",
+      1806840912,
+      "move a complexidade para outro lugar"
+     ],
+     [
+      "2027-04-04#11",
+      1806840917,
+      "volta para o monolito"
+     ],
+     [
+      "2027-04-04#12",
+      1806840919,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2027-04-04#13",
+      1806840927,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-04-04#14",
+      1806840928,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2027-04-04#15",
+      1806840935,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2027-04-04#16",
+      1806840936,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2027-04-04#17",
+      1806840937,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-04-04#18",
+      1806840938,
+      "volta para tabs"
+     ],
+     [
+      "2027-04-04#19",
+      1806840942,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-04-04#20",
+      1806840943,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-04-04#21",
+      1806840944,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2027-04-04#22",
+      1806840946,
+      "não era DNS (era DNS)"
+     ],
+     [
+      "2027-04-04#23",
+      1806840950,
+      "extrai interface com uma única implementação"
+     ],
+     [
+      "2027-04-04#24",
+      1806840951,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-04-04#25",
+      1806840952,
+      "depende"
+     ],
+     [
+      "2027-04-04#26",
+      1806840954,
+      "troca herança por composição e arrependimento"
+     ],
+     [
+      "2027-04-04#27",
+      1806840955,
+      "remove código que eu mesmo escrevi"
+     ],
+     [
+      "2027-04-04#28",
+      1806840956,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-04-04#29",
+      1806840957,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2027-04-04#30",
+      1806840958,
+      "era DNS"
+     ]
+    ]
+   },
+   {
+    "data": "2027-07-19",
+    "plano": [
+     [
+      "2027-07-19#1",
+      1815999300,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-07-19#2",
+      1815999301,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2027-07-19#3",
+      1815999302,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2027-07-19#4",
+      1815999304,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-07-19#5",
+      1815999308,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2027-07-19#6",
+      1815999314,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2027-07-19#7",
+      1815999317,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2027-07-19#8",
+      1815999320,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2027-07-19#9",
+      1815999322,
+      "volta para o monolito"
+     ],
+     [
+      "2027-07-19#10",
+      1815999324,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2027-07-19#11",
+      1815999326,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-07-19#12",
+      1815999327,
+      "corrige fuso horário"
+     ],
+     [
+      "2027-07-19#13",
+      1815999328,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2027-07-19#14",
+      1815999329,
+      "não era DNS (era DNS)"
+     ],
+     [
+      "2027-07-19#15",
+      1815999330,
+      "corrige fuso horário pela última vez"
+     ],
+     [
+      "2027-07-19#16",
+      1815999333,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2027-07-19#17",
+      1815999335,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2027-07-19#18",
+      1815999337,
+      "fecha issue como comportamento esperado"
+     ],
+     [
+      "2027-07-19#19",
+      1815999340,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2027-07-19#20",
+      1815999341,
+      "renomeia Manager para Service"
+     ],
+     [
+      "2027-07-19#21",
+      1815999342,
+      "nomeia a gambiarra em inglês"
+     ],
+     [
+      "2027-07-19#22",
+      1815999343,
+      "simplifica a abstração que eu defendi em reunião"
+     ],
+     [
+      "2027-07-19#23",
+      1815999344,
+      "depende"
+     ],
+     [
+      "2027-07-19#24",
+      1815999345,
+      "remove dependência que fazia uma soma"
+     ],
+     [
+      "2027-07-19#25",
+      1815999346,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-07-19#26",
+      1815999349,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-07-19#27",
+      1815999352,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-07-19#28",
+      1815999353,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-07-19#29",
+      1815999358,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-07-19#30",
+      1815999359,
+      "remove código que eu mesmo escrevi"
+     ]
+    ]
+   },
+   {
+    "data": "2027-09-05",
+    "plano": [
+     [
+      "2027-09-05#1",
+      1820146502,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2027-09-05#2",
+      1820146503,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2027-09-05#3",
+      1820146505,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2027-09-05#4",
+      1820146506,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2027-09-05#5",
+      1820146507,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2027-09-05#6",
+      1820146508,
+      "renomeia Manager para Service"
+     ],
+     [
+      "2027-09-05#7",
+      1820146511,
+      "a dívida técnica venceu, renegociando"
+     ],
+     [
+      "2027-09-05#8",
+      1820146515,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-09-05#9",
+      1820146517,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2027-09-05#10",
+      1820146519,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2027-09-05#11",
+      1820146521,
+      "nomeia a gambiarra em inglês"
+     ],
+     [
+      "2027-09-05#12",
+      1820146523,
+      "volta para tabs"
+     ],
+     [
+      "2027-09-05#13",
+      1820146524,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2027-09-05#14",
+      1820146525,
+      "troca herança por composição e arrependimento"
+     ],
+     [
+      "2027-09-05#15",
+      1820146527,
+      "documenta a gambiarra como padrão de projeto"
+     ],
+     [
+      "2027-09-05#16",
+      1820146529,
+      "era DNS"
+     ],
+     [
+      "2027-09-05#17",
+      1820146531,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2027-09-05#18",
+      1820146536,
+      "git blame apontou para mim"
+     ],
+     [
+      "2027-09-05#19",
+      1820146538,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-09-05#20",
+      1820146539,
+      "aceita o code review sem discutir (mentira)"
+     ],
+     [
+      "2027-09-05#21",
+      1820146540,
+      "volta para o monolito"
+     ],
+     [
+      "2027-09-05#22",
+      1820146542,
+      "remove TODO de 2019 sem fazer"
+     ],
+     [
+      "2027-09-05#23",
+      1820146544,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-09-05#24",
+      1820146547,
+      "simplifica a abstração que eu defendi em reunião"
+     ],
+     [
+      "2027-09-05#25",
+      1820146550,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-09-05#26",
+      1820146553,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2027-09-05#27",
+      1820146554,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-09-05#28",
+      1820146556,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-09-05#29",
+      1820146557,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-09-05#30",
+      1820146559,
+      "remove dependência que fazia uma soma"
+     ]
+    ]
+   },
+   {
+    "data": "2027-11-07",
+    "plano": [
+     [
+      "2027-11-07#1",
+      1825589700,
+      "isso podia ser um cron"
+     ],
+     [
+      "2027-11-07#2",
+      1825589703,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2027-11-07#3",
+      1825589705,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2027-11-07#4",
+      1825589706,
+      "documenta a gambiarra como padrão de projeto"
+     ],
+     [
+      "2027-11-07#5",
+      1825589708,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2027-11-07#6",
+      1825589709,
+      "git blame apontou para mim"
+     ],
+     [
+      "2027-11-07#7",
+      1825589710,
+      "simplifica a abstração que eu defendi em reunião"
+     ],
+     [
+      "2027-11-07#8",
+      1825589716,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2027-11-07#9",
+      1825589717,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2027-11-07#10",
+      1825589719,
+      "adiciona TODO para o próximo sênior"
+     ],
+     [
+      "2027-11-07#11",
+      1825589721,
+      "renomeia Manager para Service"
+     ],
+     [
+      "2027-11-07#12",
+      1825589722,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2027-11-07#13",
+      1825589724,
+      "corrige fuso horário pela última vez"
+     ],
+     [
+      "2027-11-07#14",
+      1825589728,
+      "não era DNS (era DNS)"
+     ],
+     [
+      "2027-11-07#15",
+      1825589733,
+      "fecha issue como comportamento esperado"
+     ],
+     [
+      "2027-11-07#16",
+      1825589735,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2027-11-07#17",
+      1825589736,
+      "remove dependência que fazia uma soma"
+     ],
+     [
+      "2027-11-07#18",
+      1825589737,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2027-11-07#19",
+      1825589738,
+      "depende"
+     ],
+     [
+      "2027-11-07#20",
+      1825589739,
+      "move a complexidade para outro lugar"
+     ],
+     [
+      "2027-11-07#21",
+      1825589741,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2027-11-07#22",
+      1825589745,
+      "volta para o monolito"
+     ],
+     [
+      "2027-11-07#23",
+      1825589746,
+      "desfaz a reescrita"
+     ],
+     [
+      "2027-11-07#24",
+      1825589747,
+      "no meu tempo isso era um script em Perl"
+     ],
+     [
+      "2027-11-07#25",
+      1825589748,
+      "corrige fuso horário"
+     ],
+     [
+      "2027-11-07#26",
+      1825589750,
+      "extrai interface com uma única implementação"
+     ],
+     [
+      "2027-11-07#27",
+      1825589751,
+      "volta para tabs"
+     ],
+     [
+      "2027-11-07#28",
+      1825589754,
+      "otimização prematura, porém minha"
+     ],
+     [
+      "2027-11-07#29",
+      1825589758,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2027-11-07#30",
+      1825589759,
+      "a dívida técnica venceu, renegociando"
+     ]
+    ]
+   },
+   {
+    "data": "2028-02-29",
+    "plano": [
+     [
+      "2028-02-29#1",
+      1835439304,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2028-02-29#2",
+      1835439306,
+      "volta para o monolito"
+     ],
+     [
+      "2028-02-29#3",
+      1835439310,
+      "reverte a decisão arquitetural"
+     ],
+     [
+      "2028-02-29#4",
+      1835439311,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2028-02-29#5",
+      1835439312,
+      "deleta microsserviço que ninguém chamava"
+     ],
+     [
+      "2028-02-29#6",
+      1835439313,
+      "não era bug, era decisão arquitetural"
+     ],
+     [
+      "2028-02-29#7",
+      1835439314,
+      "invalida o cache, reza e segue"
+     ],
+     [
+      "2028-02-29#8",
+      1835439315,
+      "corrige fuso horário"
+     ],
+     [
+      "2028-02-29#9",
+      1835439316,
+      "documenta a gambiarra como padrão de projeto"
+     ],
+     [
+      "2028-02-29#10",
+      1835439322,
+      "desfaz a reescrita"
+     ],
+     [
+      "2028-02-29#11",
+      1835439324,
+      "extrai interface com uma única implementação"
+     ],
+     [
+      "2028-02-29#12",
+      1835439327,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2028-02-29#13",
+      1835439328,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2028-02-29#14",
+      1835439329,
+      "a dívida técnica venceu, renegociando"
+     ],
+     [
+      "2028-02-29#15",
+      1835439334,
+      "volta para tabs"
+     ],
+     [
+      "2028-02-29#16",
+      1835439335,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2028-02-29#17",
+      1835439338,
+      "adiciona TODO para o próximo sênior"
+     ],
+     [
+      "2028-02-29#18",
+      1835439339,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2028-02-29#19",
+      1835439340,
+      "remove código que eu mesmo escrevi"
+     ],
+     [
+      "2028-02-29#20",
+      1835439341,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2028-02-29#21",
+      1835439342,
+      "isso podia ser um cron"
+     ],
+     [
+      "2028-02-29#22",
+      1835439343,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2028-02-29#23",
+      1835439346,
+      "nomeia a gambiarra em inglês"
+     ],
+     [
+      "2028-02-29#24",
+      1835439348,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2028-02-29#25",
+      1835439349,
+      "remove interface com uma única implementação"
+     ],
+     [
+      "2028-02-29#26",
+      1835439352,
+      "depende"
+     ],
+     [
+      "2028-02-29#27",
+      1835439353,
+      "remove TODO de 2019 sem fazer"
+     ],
+     [
+      "2028-02-29#28",
+      1835439354,
+      "era DNS"
+     ],
+     [
+      "2028-02-29#29",
+      1835439358,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2028-02-29#30",
+      1835439359,
+      "otimização prematura, porém minha"
+     ]
+    ]
+   },
+   {
+    "data": "2028-12-31",
+    "plano": [
+     [
+      "2028-12-31#1",
+      1861877700,
+      "invalida o cache, reza e segue"
+     ],
+     [
+      "2028-12-31#2",
+      1861877703,
+      "não mexe nisso, eu sei por quê"
+     ],
+     [
+      "2028-12-31#3",
+      1861877705,
+      "isso podia ser um cron"
+     ],
+     [
+      "2028-12-31#4",
+      1861877708,
+      "otimização prematura, porém minha"
+     ],
+     [
+      "2028-12-31#5",
+      1861877710,
+      "git blame apontou para mim"
+     ],
+     [
+      "2028-12-31#6",
+      1861877711,
+      "depende"
+     ],
+     [
+      "2028-12-31#7",
+      1861877712,
+      "isso já estava quebrado antes de mim"
+     ],
+     [
+      "2028-12-31#8",
+      1861877713,
+      "adiciona índice e vira herói"
+     ],
+     [
+      "2028-12-31#9",
+      1861877717,
+      "aceita o code review sem discutir (mentira)"
+     ],
+     [
+      "2028-12-31#10",
+      1861877718,
+      "isso podia ser um arquivo de texto"
+     ],
+     [
+      "2028-12-31#11",
+      1861877720,
+      "era DNS"
+     ],
+     [
+      "2028-12-31#12",
+      1861877726,
+      "corrige fuso horário"
+     ],
+     [
+      "2028-12-31#13",
+      1861877727,
+      "esqueci por que não era para mexer nisso"
+     ],
+     [
+      "2028-12-31#14",
+      1861877728,
+      "troca herança por composição e arrependimento"
+     ],
+     [
+      "2028-12-31#15",
+      1861877729,
+      "estimei dois dias, foram dois sprints"
+     ],
+     [
+      "2028-12-31#16",
+      1861877730,
+      "remove código que eu mesmo escrevi"
+     ],
+     [
+      "2028-12-31#17",
+      1861877733,
+      "separa em microsserviços de novo"
+     ],
+     [
+      "2028-12-31#18",
+      1861877734,
+      "documenta o que ninguém vai ler"
+     ],
+     [
+      "2028-12-31#19",
+      1861877736,
+      "troca tabs por espaços e perde um amigo"
+     ],
+     [
+      "2028-12-31#20",
+      1861877737,
+      "corrige fuso horário pela última vez"
+     ],
+     [
+      "2028-12-31#21",
+      1861877739,
+      "remove TODO de 2019 sem fazer"
+     ],
+     [
+      "2028-12-31#22",
+      1861877740,
+      "apaga 300 linhas, melhor commit do ano"
+     ],
+     [
+      "2028-12-31#23",
+      1861877741,
+      "reescreve em uma tarde o que levou um trimestre"
+     ],
+     [
+      "2028-12-31#24",
+      1861877746,
+      "funciona, mas eu não aprovaria"
+     ],
+     [
+      "2028-12-31#25",
+      1861877747,
+      "renomeia Service para Handler"
+     ],
+     [
+      "2028-12-31#26",
+      1861877748,
+      "fecha issue como comportamento esperado"
+     ],
+     [
+      "2028-12-31#27",
+      1861877752,
+      "aprovado com ressalvas por mim mesmo"
+     ],
+     [
+      "2028-12-31#28",
+      1861877754,
+      "move a complexidade para outro lugar"
+     ],
+     [
+      "2028-12-31#29",
+      1861877758,
+      "não era DNS (era DNS)"
+     ],
+     [
+      "2028-12-31#30",
+      1861877759,
+      "adiciona TODO para o próximo sênior"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "config": {
+   "repo": "/x",
+   "email": "a@b",
+   "min": 10,
+   "max": 20,
+   "inicio": "01:00",
+   "fim": "04:00",
+   "folga": 0,
+   "fuso": "America/New_York",
+   "persona": "dev-ia",
+   "seed": "seed-de-teste",
+   "criadoEm": "2027-01-01T10:00:00-03:00"
+  },
+  "dias": [
+   {
+    "data": "2027-01-01",
+    "plano": [
+     [
+      "2027-01-01#1",
+      1798783406,
+      "três classes abstratas para somar dois números"
+     ],
+     [
+      "2027-01-01#2",
+      1798784264,
+      "a janela de contexto acabou antes do bug"
+     ],
+     [
+      "2027-01-01#3",
+      1798785258,
+      "acabaram os tokens, commitando assim mesmo"
+     ],
+     [
+      "2027-01-01#4",
+      1798786772,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-01-01#5",
+      1798787087,
+      "adiciona \"não invente\" ao prompt"
+     ],
+     [
+      "2027-01-01#6",
+      1798787316,
+      "try/catch em volta de tudo, por segurança"
+     ],
+     [
+      "2027-01-01#7",
+      1798787327,
+      "a explicação também estava errada"
+     ],
+     [
+      "2027-01-01#8",
+      1798787385,
+      "você tem toda a razão, corrige o erro"
+     ],
+     [
+      "2027-01-01#9",
+      1798789238,
+      "volta para o modelo anterior"
+     ],
+     [
+      "2027-01-01#10",
+      1798792309,
+      "remove o design system, mantém o botão"
+     ],
+     [
+      "2027-01-01#11",
+      1798793619,
+      "implementa o método que a IA inventou"
+     ]
+    ]
+   },
+   {
+    "data": "2027-02-28",
+    "plano": [
+     [
+      "2027-02-28#1",
+      1803794480,
+      "os testes passam porque a IA apagou os testes"
+     ],
+     [
+      "2027-02-28#2",
+      1803796264,
+      "pedi um botão, ganhei um design system"
+     ],
+     [
+      "2027-02-28#3",
+      1803796654,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-02-28#4",
+      1803796764,
+      "apaga utils2, utils-novo e utils-final"
+     ],
+     [
+      "2027-02-28#5",
+      1803798243,
+      "a explicação também estava errada"
+     ],
+     [
+      "2027-02-28#6",
+      1803798463,
+      "pergunta para a IA o que esse commit faz"
+     ],
+     [
+      "2027-02-28#7",
+      1803800919,
+      "volta para o modelo anterior"
+     ],
+     [
+      "2027-02-28#8",
+      1803801420,
+      "a IA revisou e aprovou a si mesma"
+     ],
+     [
+      "2027-02-28#9",
+      1803802263,
+      "importa biblioteca que não existe"
+     ],
+     [
+      "2027-02-28#10",
+      1803802529,
+      "adiciona \"não invente\" ao prompt"
+     ],
+     [
+      "2027-02-28#11",
+      1803802640,
+      "dois agentes discordaram, usei cara ou coroa"
+     ],
+     [
+      "2027-02-28#12",
+      1803803518,
+      "ajusta o prompt, não o código"
+     ],
+     [
+      "2027-02-28#13",
+      1803803560,
+      "a janela de contexto acabou antes do bug"
+     ],
+     [
+      "2027-02-28#14",
+      1803804972,
+      "o agente ficou em loop, eu também"
+     ]
+    ]
+   },
+   {
+    "data": "2027-03-14",
+    "plano": [
+     [
+      "2027-03-14#1",
+      1805004387,
+      "remove 400 linhas que ninguém pediu"
+     ],
+     [
+      "2027-03-14#2",
+      1805005484,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-03-14#3",
+      1805005502,
+      "o catch está vazio, por elegância"
+     ],
+     [
+      "2027-03-14#4",
+      1805005888,
+      "try/catch em volta de tudo, por segurança"
+     ],
+     [
+      "2027-03-14#5",
+      1805006127,
+      "importa biblioteca que não existe"
+     ],
+     [
+      "2027-03-14#6",
+      1805007457,
+      "remove biblioteca que não existe"
+     ],
+     [
+      "2027-03-14#7",
+      1805007815,
+      "código 100% humano (gerado)"
+     ],
+     [
+      "2027-03-14#8",
+      1805008347,
+      "troca de modelo e culpa o anterior"
+     ],
+     [
+      "2027-03-14#9",
+      1805009887,
+      "agora sim, solução definitiva (tentativa 6)"
+     ],
+     [
+      "2027-03-14#10",
+      1805010063,
+      "a IA inventou esse método, mas devia existir"
+     ]
+    ]
+   },
+   {
+    "data": "2027-04-04",
+    "plano": [
+     [
+      "2027-04-04#1",
+      1806814938,
+      "põe os emojis de volta, o cliente gostou"
+     ],
+     [
+      "2027-04-04#2",
+      1806815306,
+      "adiciona \"não invente\" ao prompt"
+     ],
+     [
+      "2027-04-04#3",
+      1806815488,
+      "restaura os testes que a IA apagou"
+     ],
+     [
+      "2027-04-04#4",
+      1806815695,
+      "adiciona \"é sério\" ao prompt"
+     ],
+     [
+      "2027-04-04#5",
+      1806816622,
+      "implementa o método que a IA inventou"
+     ],
+     [
+      "2027-04-04#6",
+      1806818723,
+      "remove biblioteca que não existe"
+     ],
+     [
+      "2027-04-04#7",
+      1806819134,
+      "remove 400 linhas que ninguém pediu"
+     ],
+     [
+      "2027-04-04#8",
+      1806819373,
+      "pergunta para a IA o que esse commit faz"
+     ],
+     [
+      "2027-04-04#9",
+      1806819615,
+      "remove comentário explicando que i++ incrementa i"
+     ],
+     [
+      "2027-04-04#10",
+      1806820059,
+      "a IA revisou e aprovou a si mesma"
+     ],
+     [
+      "2027-04-04#11",
+      1806820665,
+      "a IA disse que funciona"
+     ],
+     [
+      "2027-04-04#12",
+      1806822247,
+      "a IA inventou esse método, mas devia existir"
+     ],
+     [
+      "2027-04-04#13",
+      1806822296,
+      "a IA pediu desculpas e quebrou de novo"
+     ],
+     [
+      "2027-04-04#14",
+      1806822507,
+      "remove o design system, mantém o botão"
+     ],
+     [
+      "2027-04-04#15",
+      1806824051,
+      "você tem toda a razão, corrige o erro"
+     ],
+     [
+      "2027-04-04#16",
+      1806824069,
+      "a explicação também estava errada"
+     ],
+     [
+      "2027-04-04#17",
+      1806825062,
+      "três classes abstratas para somar dois números"
+     ],
+     [
+      "2027-04-04#18",
+      1806825477,
+      "a IA ajustou o teste para concordar com o bug"
+     ]
+    ]
+   },
+   {
+    "data": "2027-07-19",
+    "plano": [
+     [
+      "2027-07-19#1",
+      1815973694,
+      "troca de modelo e culpa o anterior"
+     ],
+     [
+      "2027-07-19#2",
+      1815973737,
+      "aceita tudo sem ler"
+     ],
+     [
+      "2027-07-19#3",
+      1815973864,
+      "código 100% humano (gerado)"
+     ],
+     [
+      "2027-07-19#4",
+      1815973973,
+      "vibe coding, sem a vibe"
+     ],
+     [
+      "2027-07-19#5",
+      1815974240,
+      "três classes abstratas para somar dois números"
+     ],
+     [
+      "2027-07-19#6",
+      1815974887,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-07-19#7",
+      1815975317,
+      "a IA pediu desculpas e quebrou de novo"
+     ],
+     [
+      "2027-07-19#8",
+      1815975678,
+      "remove README de 900 linhas gerado sozinho"
+     ],
+     [
+      "2027-07-19#9",
+      1815976002,
+      "prompt v14 final"
+     ],
+     [
+      "2027-07-19#10",
+      1815977234,
+      "remove emoji do log de produção"
+     ],
+     [
+      "2027-07-19#11",
+      1815977290,
+      "a janela de contexto acabou antes do bug"
+     ],
+     [
+      "2027-07-19#12",
+      1815977429,
+      "cola o erro no chat e torce"
+     ],
+     [
+      "2027-07-19#13",
+      1815978956,
+      "agora sim, solução definitiva (tentativa 6)"
+     ],
+     [
+      "2027-07-19#14",
+      1815979598,
+      "try/catch em volta de tudo, por segurança"
+     ],
+     [
+      "2027-07-19#15",
+      1815980011,
+      "a IA revisou e aprovou a si mesma"
+     ],
+     [
+      "2027-07-19#16",
+      1815981444,
+      "a explicação também estava errada"
+     ],
+     [
+      "2027-07-19#17",
+      1815981800,
+      "pergunta para a IA o que esse commit faz"
+     ],
+     [
+      "2027-07-19#18",
+      1815982163,
+      "põe os emojis de volta, o cliente gostou"
+     ],
+     [
+      "2027-07-19#19",
+      1815982222,
+      "importa biblioteca que não existe"
+     ]
+    ]
+   },
+   {
+    "data": "2027-09-05",
+    "plano": [
+     [
+      "2027-09-05#1",
+      1820120730,
+      "adiciona \"não invente\" ao prompt"
+     ],
+     [
+      "2027-09-05#2",
+      1820121425,
+      "pergunta para a IA o que esse commit faz"
+     ],
+     [
+      "2027-09-05#3",
+      1820121931,
+      "remove biblioteca que não existe"
+     ],
+     [
+      "2027-09-05#4",
+      1820121947,
+      "remove o design system, mantém o botão"
+     ],
+     [
+      "2027-09-05#5",
+      1820122264,
+      "remove README de 900 linhas gerado sozinho"
+     ],
+     [
+      "2027-09-05#6",
+      1820125024,
+      "o agente ficou em loop, eu também"
+     ],
+     [
+      "2027-09-05#7",
+      1820125451,
+      "esse trecho eu mesmo escrevi, dá para notar"
+     ],
+     [
+      "2027-09-05#8",
+      1820127516,
+      "lê o que aceitou e desfaz"
+     ],
+     [
+      "2027-09-05#9",
+      1820127957,
+      "acabaram os tokens, commitando assim mesmo"
+     ],
+     [
+      "2027-09-05#10",
+      1820129592,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-09-05#11",
+      1820130551,
+      "importa biblioteca que não existe"
+     ],
+     [
+      "2027-09-05#12",
+      1820130653,
+      "troca de modelo e culpa o anterior"
+     ],
+     [
+      "2027-09-05#13",
+      1820130691,
+      "agora sim, solução definitiva (tentativa 6)"
+     ]
+    ]
+   },
+   {
+    "data": "2027-11-07",
+    "plano": [
+     [
+      "2027-11-07#1",
+      1825564731,
+      "os testes passam porque a IA apagou os testes"
+     ],
+     [
+      "2027-11-07#2",
+      1825564962,
+      "adiciona \"não invente\" ao prompt"
+     ],
+     [
+      "2027-11-07#3",
+      1825565410,
+      "remove comentário explicando que i++ incrementa i"
+     ],
+     [
+      "2027-11-07#4",
+      1825565852,
+      "pede para a IA explicar o código da IA"
+     ],
+     [
+      "2027-11-07#5",
+      1825566536,
+      "remove 400 linhas que ninguém pediu"
+     ],
+     [
+      "2027-11-07#6",
+      1825566908,
+      "ajusta o prompt, não o código"
+     ],
+     [
+      "2027-11-07#7",
+      1825572227,
+      "adiciona \"por favor\" ao prompt"
+     ],
+     [
+      "2027-11-07#8",
+      1825573755,
+      "esse trecho eu mesmo escrevi, dá para notar"
+     ],
+     [
+      "2027-11-07#9",
+      1825574623,
+      "a IA refatorou o que estava funcionando"
+     ],
+     [
+      "2027-11-07#10",
+      1825577000,
+      "soma dois números sem classe abstrata"
+     ],
+     [
+      "2027-11-07#11",
+      1825577409,
+      "cola o erro no chat e torce"
+     ]
+    ]
+   },
+   {
+    "data": "2028-02-29",
+    "plano": [
+     [
+      "2028-02-29#1",
+      1835416998,
+      "adiciona \"é sério\" ao prompt"
+     ],
+     [
+      "2028-02-29#2",
+      1835417133,
+      "dois agentes discordaram, usei cara ou coroa"
+     ],
+     [
+      "2028-02-29#3",
+      1835418166,
+      "try/catch em volta de tudo, por segurança"
+     ],
+     [
+      "2028-02-29#4",
+      1835419684,
+      "os testes passam porque a IA apagou os testes"
+     ],
+     [
+      "2028-02-29#5",
+      1835419733,
+      "importa biblioteca que não existe"
+     ],
+     [
+      "2028-02-29#6",
+      1835420998,
+      "põe os emojis de volta, o cliente gostou"
+     ],
+     [
+      "2028-02-29#7",
+      1835421781,
+      "volta para o modelo anterior"
+     ],
+     [
+      "2028-02-29#8",
+      1835421877,
+      "implementa o método que a IA inventou"
+     ],
+     [
+      "2028-02-29#9",
+      1835422105,
+      "prompt v14 final"
+     ],
+     [
+      "2028-02-29#10",
+      1835422392,
+      "remove comentário explicando que i++ incrementa i"
+     ],
+     [
+      "2028-02-29#11",
+      1835423070,
+      "ajusta o prompt, não o código"
+     ],
+     [
+      "2028-02-29#12",
+      1835423195,
+      "remove README de 900 linhas gerado sozinho"
+     ],
+     [
+      "2028-02-29#13",
+      1835424003,
+      "você tem toda a razão, corrige o erro"
+     ],
+     [
+      "2028-02-29#14",
+      1835424145,
+      "código 100% humano (gerado)"
+     ],
+     [
+      "2028-02-29#15",
+      1835424482,
+      "a IA disse que funciona"
+     ],
+     [
+      "2028-02-29#16",
+      1835426642,
+      "remove 400 linhas que ninguém pediu"
+     ]
+    ]
+   },
+   {
+    "data": "2028-12-31",
+    "plano": [
+     [
+      "2028-12-31#1",
+      1861855579,
+      "acabaram os tokens, commitando assim mesmo"
+     ],
+     [
+      "2028-12-31#2",
+      1861856253,
+      "a IA inventou esse método, mas devia existir"
+     ],
+     [
+      "2028-12-31#3",
+      1861857966,
+      "remove biblioteca que não existe"
+     ],
+     [
+      "2028-12-31#4",
+      1861858776,
+      "implementa o método que a IA inventou"
+     ],
+     [
+      "2028-12-31#5",
+      1861858924,
+      "remove o design system, mantém o botão"
+     ],
+     [
+      "2028-12-31#6",
+      1861859302,
+      "importa biblioteca que não existe"
+     ],
+     [
+      "2028-12-31#7",
+      1861859683,
+      "a IA ajustou o teste para concordar com o bug"
+     ],
+     [
+      "2028-12-31#8",
+      1861861492,
+      "prompt v14 final"
+     ],
+     [
+      "2028-12-31#9",
+      1861861517,
+      "apaga utils2, utils-novo e utils-final"
+     ],
+     [
+      "2028-12-31#10",
+      1861861936,
+      "adiciona \"por favor\" ao prompt"
+     ],
+     [
+      "2028-12-31#11",
+      1861863191,
+      "pergunta para a IA o que esse commit faz"
+     ],
+     [
+      "2028-12-31#12",
+      1861863735,
+      "remove comentário explicando que i++ incrementa i"
+     ],
+     [
+      "2028-12-31#13",
+      1861864426,
+      "vibe coding, sem a vibe"
+     ],
+     [
+      "2028-12-31#14",
+      1861864984,
+      "cola o erro no chat e torce"
+     ],
+     [
+      "2028-12-31#15",
+      1861865013,
+      "a explicação também estava errada"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "config": {
+   "repo": "/x",
+   "email": "a@b",
+   "min": 0,
+   "max": 3,
+   "inicio": "00:00",
+   "fim": "23:59",
+   "folga": 50,
+   "fuso": "Asia/Kolkata",
+   "persona": "sexta-feira",
+   "seed": "seed-de-teste",
+   "criadoEm": "2027-01-01T10:00:00-03:00"
+  },
+  "dias": [
+   {
+    "data": "2027-01-01",
+    "plano": []
+   },
+   {
+    "data": "2027-02-28",
+    "plano": [
+     [
+      "2027-02-28#1",
+      1803837524,
+      "fecha o notebook com cuidado"
+     ]
+    ]
+   },
+   {
+    "data": "2027-03-14",
+    "plano": []
+   },
+   {
+    "data": "2027-04-04",
+    "plano": []
+   },
+   {
+    "data": "2027-07-19",
+    "plano": [
+     [
+      "2027-07-19#1",
+      1815940713,
+      "modo avião ativado"
+     ],
+     [
+      "2027-07-19#2",
+      1815955213,
+      "migração de banco às 17h45, o que pode dar errado"
+     ],
+     [
+      "2027-07-19#3",
+      1816004155,
+      "fica para a próxima sprint"
+     ]
+    ]
+   },
+   {
+    "data": "2027-09-05",
+    "plano": []
+   },
+   {
+    "data": "2027-11-07",
+    "plano": []
+   },
+   {
+    "data": "2028-02-29",
+    "plano": []
+   },
+   {
+    "data": "2028-12-31",
+    "plano": []
+   }
+  ]
+ },
+ {
+  "config": {
+   "repo": "/x",
+   "email": "a@b",
+   "min": 15,
+   "max": 15,
+   "inicio": "00:00",
+   "fim": "02:00",
+   "folga": 0,
+   "fuso": "America/Santiago",
+   "persona": "estagiario",
+   "seed": "seed-de-teste",
+   "criadoEm": "2027-01-01T10:00:00-03:00"
+  },
+  "dias": [
+   {
+    "data": "2027-01-01",
+    "plano": [
+     [
+      "2027-01-01#1",
+      1798772537,
+      "asdf"
+     ],
+     [
+      "2027-01-01#2",
+      1798773109,
+      "o sênior pediu para mudar"
+     ],
+     [
+      "2027-01-01#3",
+      1798773772,
+      "copiei do Stack Overflow"
+     ],
+     [
+      "2027-01-01#4",
+      1798774781,
+      "fix 2: agora vai"
+     ],
+     [
+      "2027-01-01#5",
+      1798774991,
+      "volta a cor do botão"
+     ],
+     [
+      "2027-01-01#6",
+      1798775144,
+      "sobe a pasta certa dessa vez"
+     ],
+     [
+      "2027-01-01#7",
+      1798775151,
+      "tira o console.log"
+     ],
+     [
+      "2027-01-01#8",
+      1798775190,
+      "agora funciona na minha máquina também"
+     ],
+     [
+      "2027-01-01#9",
+      1798776019,
+      "finge que esse commit não existe"
+     ],
+     [
+      "2027-01-01#10",
+      1798776425,
+      "console.log(\"chegou aqui\")"
+     ],
+     [
+      "2027-01-01#11",
+      1798776971,
+      "renomeia xx para dados2"
+     ],
+     [
+      "2027-01-01#12",
+      1798777040,
+      "esqueci um ponto e vírgula"
+     ],
+     [
+      "2027-01-01#13",
+      1798778472,
+      "comenta o teste que estava falhando"
+     ],
+     [
+      "2027-01-01#14",
+      1798779209,
+      "testando se o commit funciona"
+     ],
+     [
+      "2027-01-01#15",
+      1798779346,
+      "não sei por que funciona, mas funciona"
+     ]
+    ]
+   },
+   {
+    "data": "2027-02-28",
+    "plano": [
+     [
+      "2027-02-28#1",
+      1803783653,
+      "esqueci um ponto e vírgula"
+     ],
+     [
+      "2027-02-28#2",
+      1803784842,
+      "esqueci de salvar o arquivo"
+     ],
+     [
+      "2027-02-28#3",
+      1803785103,
+      "não era o último"
+     ],
+     [
+      "2027-02-28#4",
+      1803785176,
+      "copiei do Stack Overflow"
+     ],
+     [
+      "2027-02-28#5",
+      1803786162,
+      "desculpa"
+     ],
+     [
+      "2027-02-28#6",
+      1803786293,
+      "apaga o teste que estava comentado"
+     ],
+     [
+      "2027-02-28#7",
+      1803786309,
+      "renomeia xx para dados2"
+     ],
+     [
+      "2027-02-28#8",
+      1803787946,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2027-02-28#9",
+      1803788280,
+      "mais ajustes"
+     ],
+     [
+      "2027-02-28#10",
+      1803788842,
+      "reinicia e vê se volta"
+     ],
+     [
+      "2027-02-28#11",
+      1803789019,
+      "volta a cor do botão"
+     ],
+     [
+      "2027-02-28#12",
+      1803789093,
+      "desaprendi git hoje"
+     ],
+     [
+      "2027-02-28#13",
+      1803789678,
+      "aumenta o timeout até passar"
+     ],
+     [
+      "2027-02-28#14",
+      1803789706,
+      "juro que é o último"
+     ],
+     [
+      "2027-02-28#15",
+      1803790648,
+      "sobe a pasta certa dessa vez"
+     ]
+    ]
+   },
+   {
+    "data": "2027-03-14",
+    "plano": [
+     [
+      "2027-03-14#1",
+      1804993458,
+      "o sênior pediu para mudar"
+     ],
+     [
+      "2027-03-14#2",
+      1804993492,
+      "o sênior pediu para voltar"
+     ],
+     [
+      "2027-03-14#3",
+      1804994189,
+      "fix final v2 (usar esse)"
+     ],
+     [
+      "2027-03-14#4",
+      1804994201,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2027-03-14#5",
+      1804994458,
+      "finge que esse commit não existe"
+     ],
+     [
+      "2027-03-14#6",
+      1804994618,
+      "comenta o teste que estava falhando"
+     ],
+     [
+      "2027-03-14#7",
+      1804995504,
+      "fix 2: agora vai"
+     ],
+     [
+      "2027-03-14#8",
+      1804997272,
+      "não sei por que parou de funcionar"
+     ],
+     [
+      "2027-03-14#9",
+      1804997347,
+      "mais ajustes"
+     ],
+     [
+      "2027-03-14#10",
+      1804997858,
+      "aprendi git hoje"
+     ],
+     [
+      "2027-03-14#11",
+      1804997925,
+      "renomeia variável x para xx"
+     ],
+     [
+      "2027-03-14#12",
+      1804998143,
+      "aumenta o timeout até passar"
+     ],
+     [
+      "2027-03-14#13",
+      1804998498,
+      "fix final"
+     ],
+     [
+      "2027-03-14#14",
+      1804999525,
+      "sobe a pasta certa dessa vez"
+     ],
+     [
+      "2027-03-14#15",
+      1804999642,
+      "agora copiei a resposta"
+     ]
+    ]
+   },
+   {
+    "data": "2027-04-04",
+    "plano": [
+     [
+      "2027-04-04#1",
+      1806811292,
+      "agora copiei a resposta"
+     ],
+     [
+      "2027-04-04#2",
+      1806811537,
+      "desculpa"
+     ],
+     [
+      "2027-04-04#3",
+      1806811659,
+      "aumenta o timeout até passar"
+     ],
+     [
+      "2027-04-04#4",
+      1806811796,
+      "fix final de verdade"
+     ],
+     [
+      "2027-04-04#5",
+      1806812414,
+      "mais ajustes"
+     ],
+     [
+      "2027-04-04#6",
+      1806813815,
+      "copiei do Stack Overflow"
+     ],
+     [
+      "2027-04-04#7",
+      1806814249,
+      "asdf"
+     ],
+     [
+      "2027-04-04#8",
+      1806814410,
+      "funcionava na minha máquina"
+     ],
+     [
+      "2027-04-04#9",
+      1806814706,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2027-04-04#10",
+      1806815110,
+      "fix 2"
+     ],
+     [
+      "2027-04-04#11",
+      1806816165,
+      "pequena alteração (47 arquivos)"
+     ],
+     [
+      "2027-04-04#12",
+      1806816197,
+      "fix do fix"
+     ],
+     [
+      "2027-04-04#13",
+      1806816338,
+      "renomeia variável x para xx"
+     ],
+     [
+      "2027-04-04#14",
+      1806817379,
+      "fix"
+     ],
+     [
+      "2027-04-04#15",
+      1806818041,
+      "não sei por que parou de funcionar"
+     ]
+    ]
+   },
+   {
+    "data": "2027-07-19",
+    "plano": [
+     [
+      "2027-07-19#1",
+      1815969929,
+      "desfaz o agora vai"
+     ],
+     [
+      "2027-07-19#2",
+      1815969958,
+      "teste"
+     ],
+     [
+      "2027-07-19#3",
+      1815970043,
+      "agora funciona na minha máquina também"
+     ],
+     [
+      "2027-07-19#4",
+      1815970293,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2027-07-19#5",
+      1815970725,
+      "apaga o teste que estava comentado"
+     ],
+     [
+      "2027-07-19#6",
+      1815971252,
+      "põe o console.log de volta"
+     ],
+     [
+      "2027-07-19#7",
+      1815972289,
+      "renomeia variável x para xx"
+     ],
+     [
+      "2027-07-19#8",
+      1815972326,
+      "aumenta o timeout até passar"
+     ],
+     [
+      "2027-07-19#9",
+      1815972419,
+      "agora com o arquivo salvo"
+     ],
+     [
+      "2027-07-19#10",
+      1815973437,
+      "esqueci um ponto e vírgula"
+     ],
+     [
+      "2027-07-19#11",
+      1815974140,
+      "agora vai"
+     ],
+     [
+      "2027-07-19#12",
+      1815975096,
+      "testando se o commit funciona"
+     ],
+     [
+      "2027-07-19#13",
+      1815975333,
+      "mais ajustes"
+     ],
+     [
+      "2027-07-19#14",
+      1815975575,
+      "fix final de verdade"
+     ],
+     [
+      "2027-07-19#15",
+      1815975615,
+      "desaprendi git hoje"
+     ]
+    ]
+   },
+   {
+    "data": "2027-09-05",
+    "plano": [
+     [
+      "2027-09-05#1",
+      1820117042,
+      "não sei por que parou de funcionar"
+     ],
+     [
+      "2027-09-05#2",
+      1820117944,
+      "o sênior pediu para mudar"
+     ],
+     [
+      "2027-09-05#3",
+      1820118238,
+      "teste 2"
+     ],
+     [
+      "2027-09-05#4",
+      1820119328,
+      "não era o último"
+     ],
+     [
+      "2027-09-05#5",
+      1820119967,
+      "desculpa"
+     ],
+     [
+      "2027-09-05#6",
+      1820120035,
+      "põe o console.log de volta"
+     ],
+     [
+      "2027-09-05#7",
+      1820120060,
+      "ajustes"
+     ],
+     [
+      "2027-09-05#8",
+      1820120300,
+      "agora com o arquivo salvo"
+     ]
+    ]
+   },
+   {
+    "data": "2027-11-07",
+    "plano": [
+     [
+      "2027-11-07#1",
+      1825557154,
+      "fix 2"
+     ],
+     [
+      "2027-11-07#2",
+      1825557308,
+      "muda a cor do botão"
+     ],
+     [
+      "2027-11-07#3",
+      1825557311,
+      "ajustes"
+     ],
+     [
+      "2027-11-07#4",
+      1825557606,
+      "pequena alteração (47 arquivos)"
+     ],
+     [
+      "2027-11-07#5",
+      1825557901,
+      "testando se o commit funciona"
+     ],
+     [
+      "2027-11-07#6",
+      1825558357,
+      "teste 2"
+     ],
+     [
+      "2027-11-07#7",
+      1825558605,
+      "aprendi git hoje"
+     ],
+     [
+      "2027-11-07#8",
+      1825558745,
+      "apaga o teste que estava comentado"
+     ],
+     [
+      "2027-11-07#9",
+      1825559020,
+      "esqueci de salvar o arquivo"
+     ],
+     [
+      "2027-11-07#10",
+      1825559751,
+      "não sei por que parou de funcionar"
+     ],
+     [
+      "2027-11-07#11",
+      1825560203,
+      "volta a cor do botão"
+     ],
+     [
+      "2027-11-07#12",
+      1825560770,
+      "console.log(\"chegou aqui\")"
+     ],
+     [
+      "2027-11-07#13",
+      1825561348,
+      "esqueci um ponto e vírgula"
+     ],
+     [
+      "2027-11-07#14",
+      1825562933,
+      "comenta o teste que estava falhando"
+     ],
+     [
+      "2027-11-07#15",
+      1825563206,
+      "agora copiei a resposta"
+     ]
+    ]
+   },
+   {
+    "data": "2028-02-29",
+    "plano": [
+     [
+      "2028-02-29#1",
+      1835406132,
+      "volta a cor do botão"
+     ],
+     [
+      "2028-02-29#2",
+      1835406222,
+      "teste"
+     ],
+     [
+      "2028-02-29#3",
+      1835406910,
+      "reinicia e vê se volta"
+     ],
+     [
+      "2028-02-29#4",
+      1835407922,
+      "o sênior pediu para voltar"
+     ],
+     [
+      "2028-02-29#5",
+      1835407955,
+      "copiei do Stack Overflow"
+     ],
+     [
+      "2028-02-29#6",
+      1835408799,
+      "não sei por que funciona, mas funciona"
+     ],
+     [
+      "2028-02-29#7",
+      1835409321,
+      "fix final v2 (usar esse)"
+     ],
+     [
+      "2028-02-29#8",
+      1835409385,
+      "apaga o teste que estava comentado"
+     ],
+     [
+      "2028-02-29#9",
+      1835409728,
+      "agora funciona na minha máquina também"
+     ],
+     [
+      "2028-02-29#10",
+      1835410180,
+      "mais ajustes"
+     ],
+     [
+      "2028-02-29#11",
+      1835410263,
+      "fix do fix"
+     ],
+     [
+      "2028-02-29#12",
+      1835410802,
+      "ajustes"
+     ],
+     [
+      "2028-02-29#13",
+      1835410897,
+      "teste 2"
+     ],
+     [
+      "2028-02-29#14",
+      1835411121,
+      "fix 2: agora vai"
+     ],
+     [
+      "2028-02-29#15",
+      1835412561,
+      "finge que esse commit não existe"
+     ]
+    ]
+   },
+   {
+    "data": "2028-12-31",
+    "plano": [
+     [
+      "2028-12-31#1",
+      1861844652,
+      "muda a cor do botão"
+     ],
+     [
+      "2028-12-31#2",
+      1861845102,
+      "não sei por que parou de funcionar"
+     ],
+     [
+      "2028-12-31#3",
+      1861846244,
+      "funcionava na minha máquina"
+     ],
+     [
+      "2028-12-31#4",
+      1861846784,
+      "agora funciona na minha máquina também"
+     ],
+     [
+      "2028-12-31#5",
+      1861846883,
+      "sobe a pasta certa dessa vez"
+     ],
+     [
+      "2028-12-31#6",
+      1861847135,
+      "fix final v2 (usar esse)"
+     ],
+     [
+      "2028-12-31#7",
+      1861847389,
+      "agora copiei a resposta"
+     ],
+     [
+      "2028-12-31#8",
+      1861848595,
+      "ajustes"
+     ],
+     [
+      "2028-12-31#9",
+      1861848611,
+      "juro que é o último"
+     ],
+     [
+      "2028-12-31#10",
+      1861848891,
+      "ajustes dos ajustes"
+     ],
+     [
+      "2028-12-31#11",
+      1861849727,
+      "desculpa"
+     ],
+     [
+      "2028-12-31#12",
+      1861850090,
+      "fix do fix"
+     ],
+     [
+      "2028-12-31#13",
+      1861850551,
+      "renomeia variável x para xx"
+     ],
+     [
+      "2028-12-31#14",
+      1861850923,
+      "aprendi git hoje"
+     ],
+     [
+      "2028-12-31#15",
+      1861850942,
+      "console.log(\"chegou aqui 2\")"
+     ]
+    ]
+   }
+  ]
+ }
+]

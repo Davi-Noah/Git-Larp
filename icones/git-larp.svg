@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Git Larp</title>
+  <!-- Um quadradinho do gráfico de commits, disfarçado. -->
+  <rect x="36" y="36" width="440" height="440" rx="92" fill="#35a44e"/>
+  <rect x="36" y="36" width="440" height="412" rx="92" fill="#6cd671"/>
+  <g fill="none" stroke="#1f2421" stroke-linecap="round">
+    <path d="M104 146 Q158 92 226 130" stroke-width="36"/>
+    <path d="M286 130 Q354 92 408 146" stroke-width="36"/>
+    <path d="M232 226 Q256 208 280 226" stroke-width="24"/>
+  </g>
+  <g stroke="#1f2421" stroke-width="26" fill="#f4f7f1">
+    <circle cx="164" cy="236" r="72"/>
+    <circle cx="348" cy="236" r="72"/>
+  </g>
+  <g fill="#1f2421">
+    <circle cx="188" cy="246" r="27"/>
+    <circle cx="372" cy="246" r="27"/>
+    <path d="M256 350 C222 316 166 322 148 360 C138 381 118 388 98 380 C112 430 206 442 256 392 C306 442 400 430 414 380 C394 388 374 381 364 360 C346 322 290 316 256 350 Z"/>
+  </g>
+  <ellipse cx="256" cy="310" rx="42" ry="46" fill="#35a44e"/>
+</svg>
